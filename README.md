@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Abhi-repo-cs/leetcode-submissions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Abhi-repo-cs/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0200-number-of-islands](https://github.com/Abhi-repo-cs/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0238-product-of-array-except-self](https://github.com/Abhi-repo-cs/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Abhi-repo-cs/leetcode-submissions/tree/master/0001-two-sum) |
 | [0929-unique-email-addresses](https://github.com/Abhi-repo-cs/leetcode-submissions/tree/master/0929-unique-email-addresses) |
 ## Depth-First Search
 |  |
